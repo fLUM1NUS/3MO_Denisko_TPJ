@@ -1,4 +1,12 @@
-public class Duck extends Bird implements Walkable, Flyable, Swimmable{
+package species;
+
+import abilities.Flyable;
+import abilities.Swimmable;
+import abilities.Walkable;
+import base.Bird;
+
+
+public class Duck extends Bird implements Walkable, Flyable, Swimmable {
 
     private final boolean isMigratory;
 

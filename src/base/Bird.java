@@ -1,4 +1,6 @@
-abstract class Bird extends Animal {
+package base;
+
+public abstract class Bird extends Animal {
 
     protected double wingspan;
     public Bird(String name, int age, double weight, double wingspan) {

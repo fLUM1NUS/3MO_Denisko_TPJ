@@ -1,3 +1,9 @@
+package species;
+
+import abilities.Swimmable;
+import abilities.Walkable;
+import base.Bird;
+
 public class Penguin extends Bird implements Swimmable, Walkable {
     private final double maxDepth;
 

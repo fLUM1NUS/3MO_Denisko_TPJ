@@ -1,3 +1,5 @@
+package base;
+
 abstract public class Animal {
     protected String name;
     protected int age;
