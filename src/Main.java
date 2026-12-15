@@ -1,16 +1,15 @@
 void main() {
     Car car = new Car(4, 140, 3);
-    car.move();
-
     Bike bike = new Bike(2, 210, true);
-    bike.move();
-    System.out.println("luggage: " + bike.hasLuggage());
-    try {
-        bike.installLuggage();
-    } catch (Exception e) {
-        System.out.println("Luggage is already set");
-    }
-    bike.uninstallLuggage();
-    System.out.println("luggage: " + bike.hasLuggage());
 
+    Transport[] transports = {car, bike};
+    for (Transport transport : transports) {
+        transport.move();
+    }
+
+    CoffeeMachine coffeeMachine = new CoffeeMachine("LG");
+    Washable[] washables = {car, bike, coffeeMachine};
+    for (Washable washable : washables) {
+        washable.wash();
+    }
 }

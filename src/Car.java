@@ -1,4 +1,4 @@
-public class Car extends Transport {
+public class Car extends Transport implements Washable {
 
     private final int doors;
 
@@ -12,5 +12,10 @@ public class Car extends Transport {
     @Override
     public void move() {
         System.out.println(wheel + " wheels of car with " + doors + "doors are moving. Speed is " + maxSpeed);
+    }
+
+    @Override
+    public void wash() {
+        System.out.println("Car was washed");
     }
 }

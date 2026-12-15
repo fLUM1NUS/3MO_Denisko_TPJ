@@ -1,4 +1,4 @@
-public class Bike extends Transport{
+public class Bike extends Transport implements Washable {
 
     private boolean luggage;
 
@@ -24,5 +24,10 @@ public class Bike extends Transport{
         if  (luggage) {
             luggage = false;
         } else throw  new RuntimeException("Luggage is not set");
+    }
+
+    @Override
+    public void wash() {
+        System.out.println("Bike was washed");
     }
 }
